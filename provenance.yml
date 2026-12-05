@@ -8,6 +8,9 @@ artifacts:
   a2a/givebutter-agent-card.json:
     method: unknown
     evidence: no authorship recorded
+  agent-payments/givebutter-agent-payments.yml:
+    method: unknown
+    evidence: no authorship recorded
   agentic-access/givebutter-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
@@ -19,6 +22,9 @@ artifacts:
     evidence: declared in the artifact
   authentication/givebutter-authentication.yml:
     method: searched
+    evidence: declared in the artifact
+  billing-api/givebutter-billing-api.yml:
+    method: derived
     evidence: declared in the artifact
   capabilities/givebutter-capability-edges.yml:
     method: unknown
@@ -128,6 +134,9 @@ artifacts:
   heartbeat/2026-11-20.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -137,7 +146,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -209,12 +218,21 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/givebutter-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
   llms/givebutter-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
+  marketplaces/givebutter-marketplaces.yml:
+    method: searched
+    evidence: declared in the artifact
   mcp/givebutter-mcp.yml:
     method: unknown
     evidence: no authorship recorded
@@ -288,9 +306,72 @@ artifacts:
   openapi/givebutter-webhooks-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/givebutter-campaign-discount-codes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-campaign-members-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-campaign-teams-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-campaign-tickets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-campaigns-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-contact-activities-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-contact-tags-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-contacts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-funds-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-household-contacts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-households-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-messages-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/givebutter-openapi-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/givebutter-payouts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-pledges-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-recurring-plans-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-sso-accounts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-sso-campaigns-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-tickets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-transactions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-webhook-activities-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/givebutter-webhooks-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/givebutter-packages.yml:
     method: searched
     evidence: declared in the artifact
@@ -303,6 +384,9 @@ artifacts:
   plans/givebutter-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
+  price-history/givebutter-price-history.yml:
+    method: derived
+    evidence: declared in the artifact
   privacy/givebutter-privacy-policy.yml:
     method: harvested
     evidence: declared in the artifact
